@@ -2,72 +2,80 @@
 
 ### One Platform. Multiple Games. Endless Fun.
 
-A Python-based desktop gaming application that brings multiple interactive games together in one place. Explore different game modes, challenge yourself, and enjoy a collection of classic and puzzle games through a simple graphical interface.
+\<p align="center">
+&#x20; \<img src="assets/screenshots/main_menu.png" alt="GameHub Main Menu" width="800">
+\</p>
 
-\<p align="center">   \<img src="assets/screenshots/main_menu.png" alt="GameHub Main Menu" width="750"> \</p>
+\<p align="center">
+&#x20; A collection of interactive games built with Python and Tkinter.
+&#x20; \<br>
+&#x20; Play. Think. Challenge. Have Fun!
+\</p>
 
-\<p align="center">   \*\*Python\*\* · \*\*Tkinter\*\* · \*\*Object-Oriented Programming\*\* · \*\*Desktop Application\*\* \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" alt="Python">
+&#x20; \<img src="[https://img.shields.io/badge/GUI-Tkinter-orange](https://img.shields.io/badge/GUI-Tkinter-orange)" alt="Tkinter">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Desktop%20Application-green](https://img.shields.io/badge/Project-Desktop%20Application-green)" alt="Desktop Application">
+\</p>
 
 ---
 
-## ✨ About GameHub
+## 🌟 About the Project
 
-**GameHub** is a multi-game desktop application developed using Python and Tkinter. It provides a single platform where users can enjoy different games with interactive controls and multiple gameplay modes.
+**GameHub** is a Python-based desktop gaming application designed to bring multiple interactive games together on one platform.
 
-The project demonstrates practical programming concepts, GUI development, event handling, game logic, and file handling through an interactive gaming experience.
+Instead of switching between different applications, users can enjoy a variety of classic and puzzle games through a simple graphical interface.
 
-## 🕹️ Games & Features
+The project combines programming logic, object-oriented concepts, GUI development, and interactive gameplay to create an engaging gaming experience.
 
-### 1. Tic-Tac-Toe – Two Player Mode
+## 🎯 Explore the Games
 
-Enjoy the classic Tic-Tac-Toe game with another player.
+GameHub currently features **5 game experiences with multiple gameplay modes**.
 
-**Features**
+---
+
+## ❌⭕ 1. Tic-Tac-Toe
+
+Challenge a friend or compete against the computer in the classic Tic-Tac-Toe game.
+
+### 👥 Two Player Mode
 
 - Interactive 3 × 3 game board.
 - Alternating turns between X and O.
 - Automatic win and draw detection.
-- Visual indication of winning results.
-- Option to play again.
+- Winning result display.
+- Replay option.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/tic-tac-toe_two_player.png" alt="Tic Tac Toe Two Player" width="650">
-\</p>
+**Game Screenshots**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/tic-tac-toe_two_player_X.png" alt="Tic Tac Toe X Turn" width="320">
-&#x20; \&nbsp;
-&#x20; \<img src="assets/screenshots/tic-tac-toe_two_player_O.png" alt="Tic Tac Toe O Turn" width="320">
-\</p>
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/two_player_win.png" alt="Two Player Winning Result" width="500">
-\</p>
 
-### 2. Tic-Tac-Toe – Player vs Computer
 
-Challenge the computer and test your strategy.
 
-**Features**
+
+
+
+
+### 🤖 Player vs Computer
 
 - Play against a computer opponent.
 - Computer attempts to win or block the player's winning move.
 - Automatic win and draw detection.
 - Interactive gameplay.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/player_vs_computer.png" alt="Player vs Computer" width="650">
-\</p>
+**Game Screenshots**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/computer_win.png" alt="Computer Winning Result" width="500">
-\</p>
 
-### 3. Hangman – Classic Mode
+
+
+
+---
+
+## 🔤 2. Hangman
 
 Test your vocabulary and guessing skills by identifying hidden programming-language words.
 
-**Features**
+### 🎮 Classic Mode
 
 - Random programming-language words.
 - Clue-based guessing.
@@ -76,23 +84,17 @@ Test your vocabulary and guessing skills by identifying hidden programming-langu
 - Limited incorrect attempts.
 - Win and lose results.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/hangman_menu.png" alt="Hangman Menu" width="650">
-\</p>
+**Game Screenshots**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/hangman_classic_mode.png" alt="Hangman Classic Mode" width="650">
-\</p>
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/hangman_lost.png" alt="Hangman Lost Result" width="500">
-\</p>
 
-### 4. Hangman – Race Mode
 
-Challenge yourself to guess the hidden word before time runs out.
 
-**Features**
+
+
+### ⏳ Race Mode
+
+Can you guess the hidden word before time runs out?
 
 - Countdown-based gameplay.
 - Random programming-language words.
@@ -100,41 +102,45 @@ Challenge yourself to guess the hidden word before time runs out.
 - Limited incorrect attempts.
 - Time-based challenge.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/hangman_mode_1.png" alt="Hangman Mode Selection" width="550">
-\</p>
+**Game Screenshots**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/hangman_race_mode.png" alt="Hangman Race Mode" width="650">
-\</p>
 
-### 5. 2048 – Number Puzzle
 
-Combine matching numbered tiles and work towards reaching the 2048 tile.
 
-**Features**
 
-- Multiple difficulty levels and board configurations.
+---
+
+## 🔢 3. 2048 – Number Puzzle
+
+A classic number-merging puzzle where the goal is to combine matching tiles and reach the 2048 tile.
+
+### 🎲 Game Features
+
 - Beginner, Standard, and Advanced modes.
-- Interactive keyboard controls.
+- Multiple board configurations.
+- Arrow-key controls.
 - Automatic tile generation.
 - Matching tile merging.
 - Score tracking.
 - Game-over detection.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/2048_Menu.png" alt="2048 Game Menu" width="600">
-\</p>
+**Game Screenshots**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/2048_Beginner.png" alt="2048 Beginner Mode" width="320">
-&#x20; \&nbsp;
-&#x20; \<img src="assets/screenshots/2048_Standard.png" alt="2048 Standard Mode" width="320">
-\</p>
+**Game Menu**
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/2048_Advanced.png" alt="2048 Advanced Mode" width="500">
-\</p>
+
+
+**Beginner Mode**
+
+
+
+**Standard Mode**
+
+
+
+**Advanced Mode**
+
+
 
 ---
 
@@ -147,9 +153,12 @@ Combine matching numbered tiles and work towards reaching the 2048 tile.
 | Random     | Random word and tile generation |
 | OS         | File path handling              |
 
-## 🧠 Concepts Applied
+## 🧠 Programming Concepts Applied
 
-- Object-Oriented Programming (Classes and Objects)
+This project helped apply and strengthen the following concepts:
+
+- Object-Oriented Programming
+- Classes and Objects
 - Constructors and Methods
 - Conditional Statements
 - Loops and Lists
@@ -187,48 +196,52 @@ GameHub/
         ├── 2048_Menu.png
         ├── 2048_Beginner.png
         ├── 2048_Standard.png
-        ├── 2048_Advanced.png
-        └── Screenshot 2026-12-20 162159.png
+        └── 2048_Advanced.png
 ```
 
 ## ⚙️ Installation and Setup
 
+Follow these steps to run GameHub on your computer.
+
 ### Prerequisites
 
-- Python 3.x installed on your system.
-- Tkinter (usually included with standard Python installations).
+- Python 3.x
+- Tkinter (usually included with standard Python installations)
 
-### 1. Clone the repository
+### Step 1: Clone the repository
 
 ```bash
 git clone https://github.com/Pavithra-0909/GameHub.git
 ```
 
-### 2. Navigate to the project directory
+### Step 2: Navigate to the project folder
 
 ```bash
 cd GameHub
 ```
 
-### 3. Run the application
+### Step 3: Run the application
 
 ```bash
 python GameHub.py
 ```
 
-**Important:** Keep `programming_languages.txt` in the same directory as `GameHub.py`. This file provides the words used in Hangman.
+> **Important:** Keep `programming_languages.txt` in the same directory as `GameHub.py` because it provides the words used in Hangman.
 
 ## 🎯 Project Objective
 
-The objective of GameHub is to strengthen practical programming skills by developing an interactive desktop application that combines multiple games, graphical interfaces, user interactions, and logical problem-solving.
+The main objective of GameHub was to gain practical programming experience by building a complete desktop application.
+
+Through this project, I explored how programming concepts can be combined to develop interactive games, manage user inputs, implement game logic, and design graphical interfaces.
 
 ## 🚀 Future Enhancements
 
-- Add more interactive games.
-- Introduce player scores and leaderboards.
-- Improve game interfaces and animations.
-- Add difficulty levels and additional gameplay options.
-- Enhance the overall user experience.
+- Add more exciting games.
+- Introduce player profiles and scoreboards.
+- Implement leaderboard functionality.
+- Enhance GUI design and animations.
+- Add more difficulty levels.
+- Improve the overall gaming experience.
 
 ## 👩‍💻 Developer
 
@@ -238,6 +251,4 @@ The objective of GameHub is to strengthen practical programming skills by develo
 
 ---
 
-\<p align="center">
-&#x20; \*\*Built with Python, creativity, and a love for problem-solving. ❤️\*\*
-\</p>
+\<p align="center">   \<b>Made with Python, creativity, and a love for problem-solving. ❤️\</b>   \<br>\<br>   ⭐ If you like GameHub, consider giving this repository a star! \</p>
